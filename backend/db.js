@@ -351,8 +351,10 @@ export const menu = [
   // ----- НАПИТКИ · Разливное пиво -----
   m('Weihenstephaner Original Helles (разливное)', 'Разливное пиво', 230, 'Светлый немецкий лагер.', { group: 'drinks', nameEn: 'Weihenstephaner Original Helles (draft)', weight: '0.5 л', style: 'Pale Lager', image: null }),
   m('Arcobrau Urfass (разливное)', 'Разливное пиво', 230, 'Светлое немецкое пиво.', { group: 'drinks', nameEn: 'Arcobrau Urfass (draft)', weight: '0.5 л', style: 'Pale Beer', image: null }),
-  m('Hofbräu Original Münchner Hell (разливное)', 'Разливное пиво', 230, 'Светлый немецкий лагер.', { group: 'drinks', nameEn: 'Hofbräu Original Münchner Hell (draft)', weight: '0.5 л', style: 'Pale Lager', image: null }),
+  m('Hofbräu Original Münchner Hell (разливное)', 'Разливное пиво', 260, 'Светлый немецкий лагер.', { group: 'drinks', nameEn: 'Hofbräu Original Münchner Hell (draft)', weight: '0.5 л', style: 'Pale Lager', image: null }),
   m('Paulaner Hefe Weissbier (разливное)', 'Разливное пиво', 260, 'Немецкое светлое нефильтрованное пшеничное.', { group: 'drinks', nameEn: 'Paulaner Hefe Weissbier (draft)', weight: '0.5 л', style: 'Wheat Beer', image: null }),
+  m('Paulaner Dunkel Weissbier (разливное)', 'Разливное пиво', 260, 'Немецкое тёмное пшеничное нефильтрованное пиво.', {
+    group: 'drinks', nameEn: 'Paulaner Dunkel Weissbier (draft)', weight: '0.5 л', style: 'Dark Wheat Beer', image: '/menu/paulaner-dunkel-draft.jpg' }),
   m('Erdinger Dunkel (разливное)', 'Разливное пиво', 230, 'Немецкое тёмное пшеничное.', { group: 'drinks', nameEn: 'Erdinger Dunkel (draft)', weight: '0.4 л', style: 'Dark Wheat Beer', image: null }),
   m('Бельгийское нефильтрованное (разливное)', 'Разливное пиво', 190, 'Светлое нефильтрованное.', { group: 'drinks', nameEn: 'Belgian Unfiltered Beer (draft)', weight: '0.4 л', style: 'Pale Unfiltered', image: null }),
   m('Ирландский эль (разливное)', 'Разливное пиво', 120, 'Традиционный ирландский эль.', { group: 'drinks', nameEn: 'Irish Ale (draft)', weight: '0.4 л', style: 'Ale', image: null }),
@@ -494,6 +496,7 @@ const MENU_RENAME_TO = {
   // Разливное: у бутылочного те же марки, поэтому формат остаётся в названии,
   // а объём уходит в weight — как в остальном меню.
   'Paulaner Hefe Weissbier (0.5 L)': 'Paulaner Hefe Weissbier (разливное)',
+  'Paulaner Dunkel (0.5 L)': 'Paulaner Dunkel Weissbier (разливное)',
   'Erdinger Dunkel (0.4 L)': 'Erdinger Dunkel (разливное)',
   'Бельгийское нефильтрованное (0.4 L)': 'Бельгийское нефильтрованное (разливное)',
   'Ирландский эль (0.4 L)': 'Ирландский эль (разливное)',
@@ -533,7 +536,6 @@ const MENU_RETIRED = [
   // Снято решением владельца 2026-08-28. Еда из того же списка (стейк сёмги,
   // утка конфи) остаётся в продаже — она просто не попала в карту.
   'Arcobrau Weissbier (0.5 L)',            // разливное
-  'Paulaner Dunkel (0.5 L)',               // разливное
   'Weihenstephaner Original Helles',       // бутылочное; разливное с тем же именем остаётся
   'Franziskaner Weissbier',                // бутылочное; Franziskaner Dunkel остаётся
   'Guinness Draught Stout (банка)',
@@ -578,6 +580,8 @@ const MENU_PRICES = {
   'Сырные палочки': 60,
   'Krombacher Weizen': 200,
   'Paulaner Hefe Weissbier (разливное)': 260,
+  'Paulaner Dunkel Weissbier (разливное)': 260,
+  'Hofbräu Original Münchner Hell (разливное)': 260,
 };
 
 /**
@@ -632,6 +636,16 @@ export function retireMenuItems() {
     item.retired = true;
   }
   return retiredCount;
+}
+
+export function restoreMenuItems() {
+  // Возвращаем разливной Dunkel, ранее снятый с продажи. После этого его
+  // наличие снова управляется через стоп-лист и сохраняется при перезапуске.
+  const item = menu.find((row) => row.name === 'Paulaner Dunkel Weissbier (разливное)' && row.retired === true);
+  if (!item) return 0;
+  delete item.retired;
+  item.available = true;
+  return 1;
 }
 
 export function ensureMenuItems() {

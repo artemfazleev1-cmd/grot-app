@@ -80,6 +80,8 @@ if (_menuAdded) console.log(`🍽 Добавлено позиций меню и�
 // Позиция не удаляется — становится недоступной, история заказов цела.
 const _retired = db.retireMenuItems();
 if (_retired) console.log(`🚫 Снято с меню: ${_retired}`);
+const _restored = db.restoreMenuItems();
+if (_restored) console.log(`🍽 Возвращено в меню: ${_restored}`);
 
 // Цены, заданные кодом (см. MENU_PRICES). Применяются после досева: сначала
 // позиция должна существовать, потом ей выставляется согласованная цена.
@@ -90,7 +92,7 @@ if (_priced.length) console.log(`💵 Цены приведены к коду ($
 const _synced = db.syncMenuFields();
 if (_synced.length) console.log(`📝 Поля позиций приведены к коду: ${_synced.length}`);
 
-if (_added || _menuAdded || _retired || _priced.length || _synced.length || _renamed.length || _locked.length) persist();
+if (_added || _menuAdded || _retired || _restored || _priced.length || _synced.length || _renamed.length || _locked.length) persist();
 installShutdownHooks();
 
 // Предупреждение о живых аккаунтах с публично известными паролями.
