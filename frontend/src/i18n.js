@@ -106,6 +106,7 @@ export const STR = {
     // категории меню
     'cat_Горячие блюда': 'Горячие блюда', 'cat_Плов': 'Плов', 'cat_Бургеры': 'Бургеры', 'cat_Салаты': 'Салаты', 'cat_Тайская кухня': 'Тайская кухня', 'cat_Закуски к пиву': 'Закуски к пиву',
     'cat_Разливное пиво': 'Разливное пиво',
+    'cat_Горячие закуски': 'Горячие закуски', 'cat_Рыбные и мясные закуски': 'Рыбные и мясные закуски',
     'cat_Бутылочное пиво': 'Бутылочное пиво', 'cat_Вино': 'Вино',
     'cat_Крепкий алкоголь': 'Крепкий алкоголь', 'cat_Безалкогольные': 'Безалкогольные',
     // вход / регистрация
@@ -244,6 +245,7 @@ export const STR = {
     k_cooked_by_item: 'Cooked today by item', k_nothing_cooked: 'Nothing cooked yet today',
     'cat_Горячие блюда': 'Hot Dishes', 'cat_Плов': 'Pilaf', 'cat_Бургеры': 'Burgers', 'cat_Салаты': 'Salads', 'cat_Тайская кухня': 'Thai Cuisine', 'cat_Закуски к пиву': 'Beer Snacks',
     'cat_Разливное пиво': 'Draft Beer',
+    'cat_Горячие закуски': 'Hot Snacks', 'cat_Рыбные и мясные закуски': 'Fish & Meat Snacks',
     'cat_Бутылочное пиво': 'Bottled Beer', 'cat_Вино': 'Wine',
     'cat_Крепкий алкоголь': 'Spirits', 'cat_Безалкогольные': 'Soft Drinks',
     auth_login: 'Sign in', auth_register: 'Sign up',

@@ -129,11 +129,11 @@ export function lockDownPublicDemoAccounts(verify, randomSecret) {
 
 // ---------- Категории и меню ----------
 // Категории по группам: еда / напитки
-export const categories = ['Горячие блюда', 'Плов', 'Бургеры', 'Тайская кухня', 'Салаты', 'Закуски к пиву', 'Разливное пиво', 'Бутылочное пиво', 'Вино', 'Крепкий алкоголь', 'Безалкогольные'];
 export const categoryGroups = {
-  food: ['Горячие блюда', 'Плов', 'Бургеры', 'Тайская кухня', 'Салаты', 'Закуски к пиву'],
+  food: ['Горячие блюда', 'Плов', 'Бургеры', 'Тайская кухня', 'Салаты', 'Горячие закуски', 'Рыбные и мясные закуски', 'Закуски к пиву'],
   drinks: ['Разливное пиво', 'Бутылочное пиво', 'Вино', 'Крепкий алкоголь', 'Безалкогольные'],
 };
+export const categories = [...categoryGroups.food, ...categoryGroups.drinks];
 
 // ---------- Склад / ингредиенты (ДО меню — рецепты ссылаются по id) ----------
 // ING: slug -> id, чтобы рецепты блюд ссылались на ингредиенты надёжно.
@@ -333,9 +333,9 @@ export const menu = [
   m('Erdinger Weissbier', 'Бутылочное пиво', 220, 'Освежающее, фруктовое и насыщенное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', popular: true, image: '/menu/erdinger-weissbier-bottle.jpg' }),
   m('Erdinger Dunkel', 'Бутылочное пиво', 220, 'Солодовое и мягкое, с богатым вкусом.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный солод, хмель', image: '/menu/erdinger-dunkel-bottle.jpg' }),
   m('Krombacher Weizen', 'Бутылочное пиво', 200, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', nameEn: 'Krombacher Weizen', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: null, isNew: true }),
-  m('Paulaner Weissbier Dunkel', 'Бутылочное пиво', 230, 'Солодовое, мягкое, с нотами карамели.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/paulaner-weissbier-dunkel.jpg' }),
-  m('Paulaner Hefe Weissbier', 'Бутылочное пиво', 230, 'Лёгкое, фруктовое и натурально мутное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/paulaner-hefe-bottle.jpg' }),
-  m('Paulaner Münchner Hell Lager', 'Бутылочное пиво', 230, 'Светлый мюнхенский лагер.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
+  m('Paulaner Weissbier Dunkel', 'Бутылочное пиво', 240, 'Солодовое, мягкое, с нотами карамели.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/paulaner-weissbier-dunkel.jpg' }),
+  m('Paulaner Hefe Weissbier', 'Бутылочное пиво', 240, 'Лёгкое, фруктовое и натурально мутное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/paulaner-hefe-bottle.jpg' }),
+  m('Paulaner Münchner Hell Lager', 'Бутылочное пиво', 240, 'Светлый мюнхенский лагер.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
   m('Hofbräu Münchner Weisse', 'Бутылочное пиво', 230, 'Яркое, мягкое и идеально сбалансированное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/hofbrau-munchner-weisse.jpg' }),
   m('Hofbräu Schwarze Weisse', 'Бутылочное пиво', 210, 'Полнотелое, со вкусом солода и карамели.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/hofbrau-schwarze-weisse.jpg' }),
   m('Arcobrau Urfass Lager', 'Бутылочное пиво', 210, 'Светлый немецкий лагер.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
@@ -409,6 +409,12 @@ export const menu = [
   // ----- НАПИТКИ · Морс -----
   m('Домашний клюквенный морс 0.33 л', 'Безалкогольные', 60, 'Натуральный, освежающий и полезный напиток.', { group: 'drinks', nameEn: 'Homemade Cranberry Juice 0.33 L', style: 'Клюквенный морс', weight: '0.33 л', composition: 'клюква, вода, сахар', image: '/menu/mors-033.jpg' }),
   m('Домашний клюквенный морс 0.2 л', 'Безалкогольные', 40, 'Натуральный, освежающий и полезный напиток.', { group: 'drinks', nameEn: 'Homemade Cranberry Juice 0.2 L', style: 'Клюквенный морс', weight: '0.2 л', composition: 'клюква, вода, сахар', image: '/menu/mors-022.jpg' }),
+
+  // ----- ЕДА · Горячие, рыбные и мясные закуски -----
+  m('Самса с говядиной', 'Горячие закуски', 240, 'Печёная самса с говяжьей начинкой.', { nameEn: 'Beef Samsa', image: '' }),
+  m('Самса с курицей', 'Горячие закуски', 190, 'Печёная самса с куриной начинкой.', { nameEn: 'Chicken Samsa', image: '' }),
+  m('Самса с сыром', 'Горячие закуски', 240, 'Печёная самса с сырной начинкой.', { nameEn: 'Cheese Samsa', image: '' }),
+  m('Брускетта с копчёным лососем', 'Рыбные и мясные закуски', 190, 'Поджаренный хлеб с копчёным лососем.', { nameEn: 'Smoked Salmon Bruschetta', image: '' }),
 ];
 
 // Каждый напиток — складская позиция; 1 заказанная единица = -1 бутылка или шот.
@@ -582,6 +588,9 @@ const MENU_PRICES = {
   'Paulaner Hefe Weissbier (разливное)': 260,
   'Paulaner Dunkel Weissbier (разливное)': 260,
   'Hofbräu Original Münchner Hell (разливное)': 260,
+  'Paulaner Weissbier Dunkel': 240,
+  'Paulaner Hefe Weissbier': 240,
+  'Paulaner Münchner Hell Lager': 240,
 };
 
 /**
