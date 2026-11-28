@@ -182,103 +182,103 @@ export const menu = [
   // ----- ЕДА · Шашлык и гриль -----
   // Вес, цены и составы — по карточкам кухни (2026-08-28). Составы дословно.
   m('Шашлык из свинины', 'Горячие блюда', 250, 'Сочный и нежный свиной шашлык, идеально приготовленный на гриле.', {
-    nameEn: 'Pork Shashlik', weight: '250 г', composition: 'свиная шея, маринованный лук, фирменный соус пряно-томатный GROT', calories: 540, popular: true, image: '/menu/pork-skewer.jpg',
+    nameEn: 'Pork Shashlik', weight: '250 г', composition: 'Свиная шея, маринованный лук, фирменный соус пряно-томатный GROT.', calories: 540, popular: true, image: '/menu/pork-skewer.jpg',
     recipe: { [ING.pork]: 250, [ING.onion]: 60 } }),
   m('Шашлык из филе утки', 'Горячие блюда', 300, 'Премиальная утка с хрустящей корочкой и насыщенным вкусом.', {
-    nameEn: 'Duck Fillet Shashlik', weight: '200 г', composition: 'филе утки, маринованный лук, фирменный соус пряно-томатный GROT', calories: 560, popular: true, image: '/menu/duck-skewer.jpg',
+    nameEn: 'Duck Fillet Shashlik', weight: '200 г', composition: 'Филе утки, маринованный лук, фирменный соус пряно-томатный GROT.', calories: 560, popular: true, image: '/menu/duck-skewer.jpg',
     recipe: { [ING.duck]: 250, [ING.onion]: 30 } }),
   m('Куриные крылышки на углях', 'Горячие блюда', 250, 'Сочные куриные крылышки, приготовленные на углях до идеальной корочки.', {
-    nameEn: 'Charcoal-Grilled Chicken Wings', weight: '6 шт.', composition: 'куриные крылья, маринованный лук, фирменный соус пряно-томатный GROT', calories: 620, popular: true, image: '/menu/chicken-wings.jpg',
+    nameEn: 'Charcoal-Grilled Chicken Wings', weight: '6 шт.', composition: 'Куриные крылья, маринованный лук, фирменный соус пряно-томатный GROT.', calories: 620, popular: true, image: '/menu/chicken-wings.jpg',
     recipe: { [ING.chicken_wings]: 360 } }),
   m('Шашлык из бедра молодого цыплёнка', 'Горячие блюда', 250, '', {
-    nameEn: 'Young Chicken Thigh Shashlik', weight: '250 г', composition: 'бедро молодого цыплёнка, маринованный лук, фирменный соус пряно-томатный GROT', image: null }),
+    nameEn: 'Young Chicken Thigh Shashlik', weight: '250 г', composition: 'Бедро молодого цыплёнка, маринованный лук, фирменный соус пряно-томатный GROT.', image: null }),
   m('Шашлык из куриных крыльев', 'Горячие блюда', 300, '', {
     nameEn: 'Chicken Wing Shashlik', weight: '300 г', composition: 'цельное куриное крыло, маринованный лук, фирменный соус пряно-томатный GROT', image: null }),
   m('Свиные рёбрышки в пивном маринаде', 'Горячие блюда', 250, '', {
-    nameEn: 'Pork Ribs in Beer Marinade', weight: '250 г', composition: 'рёбра свиные, маринованный лук, горчичный соус', image: null }),
+    nameEn: 'Pork Ribs in Beer Marinade', weight: '250 г', composition: 'Свиные рёбра, маринованный лук, горчичный соус.', image: null }),
   m('Антрекот', 'Горячие блюда', 250, '', {
-    nameEn: 'Pork Entrecôte', weight: '250 г', composition: 'мясо свинины на ребре, маринованный лук, фирменный соус пряно-томатный GROT', image: null }),
+    nameEn: 'Pork Entrecôte', weight: '250 г', composition: 'Мясо свинины на ребре, маринованный лук, фирменный соус пряно-томатный GROT.', image: null }),
   m('Шашлык из баранины', 'Горячие блюда', 450, '', {
-    nameEn: 'Lamb Shashlik', weight: '200 г', composition: 'мякоть бедра баранины, маринованный лук, фирменный соус пряно-томатный GROT', image: null }),
+    nameEn: 'Lamb Shashlik', weight: '200 г', composition: 'Мякоть бедра баранины, маринованный лук, фирменный соус пряно-томатный GROT.', image: null }),
   m('Шашлык из скумбрии', 'Горячие блюда', 300, '', {
-    nameEn: 'Mackerel Shashlik', weight: '250 г', composition: 'рыба скумбрия, маринованный лук, картофельные дольки, белый соус, лимон', image: null }),
+    nameEn: 'Mackerel Shashlik', weight: '250 г', composition: 'Скумбрия, маринованный лук, картофельные дольки, белый соус, лимон.', image: null }),
   m('Куриное бедро в сливочном соусе', 'Горячие блюда', 300, '', {
-    nameEn: 'Chicken Thigh in Cream Sauce', weight: '350 г', composition: 'бедро молодого цыплёнка, сливочно-сырный соус, зелёное масло, кинза', image: null }),
+    nameEn: 'Chicken Thigh in Cream Sauce', weight: '350 г', composition: 'Бедро молодого цыплёнка, сливочно-сырный соус, зелёное масло, кинза.', image: null }),
   m('Копчёная скумбрия с отварным картофелем', 'Горячие блюда', 250, '', {
-    nameEn: 'Smoked Mackerel Fillet with Boiled Potatoes', weight: '300 г', composition: 'картофель отварной, филе копчёной скумбрии, соль, перец, цедра лайма', image: null }),
+    nameEn: 'Smoked Mackerel Fillet with Boiled Potatoes', weight: '300 г', composition: 'Картофель отварной, филе копчёной скумбрии, соль, перец, цедра лайма.', image: null }),
   m('Копчёная сельдь с отварным картофелем', 'Горячие блюда', 250, '', {
-    nameEn: 'Smoked Herring Fillet with Boiled Potatoes', weight: '300 г', composition: 'картофель отварной, филе копчёной сельди, соль, перец, цедра лайма, паприка', image: null }),
+    nameEn: 'Smoked Herring Fillet with Boiled Potatoes', weight: '300 г', composition: 'Картофель отварной, филе копчёной сельди, соль, перец, цедра лайма, паприка.', image: null }),
   m('Креветки в пиве', 'Горячие блюда', 350, '', {
-    nameEn: 'Beer-Boiled Unpeeled Shrimp', weight: '250 г', composition: 'неочищенные креветки, пиво, соль, специи', image: null }),
-  m('Утка конфи', 'Горячие блюда', 320, '', {
-    nameEn: 'Duck Confit', weight: '350 г', composition: 'утиная ножка, картофельное пюре, фирменный соус пряно-томатный GROT', image: null }),
-  m('Стейк из сёмги на углях', 'Горячие блюда', 430, '', {
-    nameEn: 'Charcoal-Grilled Salmon Steak', weight: '300 г', composition: 'сёмга, спаржа, лимон, сливочно-чесночный соус', image: null }),
+    nameEn: 'Beer-Boiled Unpeeled Shrimp', weight: '250 г', composition: 'Неочищенные креветки, пиво, соль, специи.', image: null }),
+  m('Утка конфи', 'Горячие блюда', 350, '', {
+    nameEn: 'Duck Confit', weight: '350 г', composition: 'Утиная ножка, картофельное пюре, фирменный соус GROT.', image: null }),
+  m('Стейк из сёмги на углях', 'Горячие блюда', 450, '', {
+    nameEn: 'Charcoal-Grilled Salmon Steak', weight: '300 г', composition: 'Сёмга, спаржа, лимон, сливочно-чесночный соус.', image: null }),
 
   // ----- ЕДА · Купаты -----
   // Куриные купаты сняты с меню решением кухни (см. MENU_RETIRED ниже).
   m('Купаты свиные', 'Горячие блюда', 250, '', {
-    nameEn: 'Pork Kupaty Sausages', weight: '200 г', composition: 'мясо свинины, свиной шпик, свиная черева, салат из овощей, mini waffle hashbrown, маринованный лук, горчичный соус', image: null }),
+    nameEn: 'Pork Kupaty Sausages', weight: '200 г', composition: 'Мясо свинины, свиной шпик, свиная черева, салат из овощей, mini waffle hashbrown, маринованный лук, горчичный соус.', image: null }),
   m('Купаты домашние из курицы и свинины', 'Горячие блюда', 250, '', {
-    nameEn: 'Chicken and Pork Kupaty Sausages', weight: '200 г', composition: 'мясо свинины, мясо курицы, свиная черева, салат из овощей, mini waffle hashbrown, маринованный лук, горчичный соус', image: null }),
+    nameEn: 'Chicken and Pork Kupaty Sausages', weight: '200 г', composition: 'Мясо свинины, мясо курицы, свиная черева, салат из овощей, mini waffle hashbrown, маринованный лук, горчичный соус.', image: null }),
 
   // ----- ЕДА · Плов -----
   // Свой раздел: в списке кухни плов вынесен отдельно от горячих блюд.
   m('Плов из австралийской говядины', 'Плов', 350, '', {
-    nameEn: 'Australian Beef Pilaf', weight: '400 г', composition: 'рис басмати, мясо говядины, морковь, чеснок, перец стручковый, салат ачик-чучук', image: null }),
+    nameEn: 'Australian Beef Pilaf', weight: '400 г', composition: 'Рис басмати, мясо говядины, морковь, чеснок, перец, специи, салат ачикчук.', image: null }),
   m('Плов из новозеландской баранины', 'Плов', 350, '', {
-    nameEn: 'New Zealand Lamb Pilaf', weight: '400 г', composition: 'рис басмати, мясо баранины, морковь, чеснок, перец стручковый, салат ачик-чучук', image: null }),
+    nameEn: 'New Zealand Lamb Pilaf', weight: '400 г', composition: 'Рис басмати, мясо баранины, морковь, чеснок, перец, специи, салат ачикчук.', image: null }),
 
   // ----- ЕДА · Бургеры -----
   // Названия — как в печатной карте и в списке кухни, по-английски (как у пива
   // и вина), поэтому name и nameEn совпадают. Все на булочке бриошь
   // с фирменным соусом: говяжьи по 300 бат, куриные по 250.
-  m('Beef Smash Burger', 'Бургеры', 300, 'Фирменный рецепт нашего шеф-повара: две говяжьи котлеты smash, расплавленный чеддер, фирменный соус, мягкая булочка бриошь.', {
-    nameEn: 'Beef Smash Burger', weight: '300 г', composition: 'булочка бриошь, две smash котлеты из говядины, сыр чеддер, маринованные огурцы, свежий красный лук, чипсы, фирменный соус', calories: 920, popular: true, image: '/menu/smash-burger.jpg',
+  m('Beef smash burger', 'Бургеры', 300, 'Фирменный рецепт нашего шеф-повара: две говяжьи котлеты smash, расплавленный чеддер, фирменный соус, мягкая булочка бриошь.', {
+    nameEn: 'Beef Smash Burger', weight: '300 г', composition: 'Булочка бриошь, две smash-котлеты из говядины, сыр чеддер, маринованные огурцы, свежий красный лук, чипсы, фирменный соус.', calories: 920, popular: true, image: '/menu/smash-burger.jpg',
     recipe: { [ING.beef]: 180, [ING.bun]: 1, [ING.cheddar]: 40, [ING.red_onion]: 15 } }),
-  m('Beef Smash Burger with Bacon', 'Бургеры', 300, '', {
-    nameEn: 'Beef Smash Burger with Bacon', weight: '300 г', composition: 'булочка бриошь, две smash котлеты из говядины, сыр чеддер, копчёный бекон, маринованные огурцы, красный лук, фирменный соус', image: null }),
-  m('Beef Smash Burger with Jalapeño', 'Бургеры', 300, '', {
-    nameEn: 'Beef Smash Burger with Jalapeño', weight: '300 г', composition: 'булочка бриошь, две smash котлеты из говядины, сыр чеддер, халапеньо, фирменный соус', image: null }),
-  m('Beef Mushroom Burger', 'Бургеры', 300, '', {
-    nameEn: 'Beef Mushroom Burger', weight: '300 г', composition: 'булочка бриошь, две smash котлеты из говядины, сыр чеддер, творожный сыр, шампиньоны, фирменный соус', image: null }),
+  m('Beef smash burger bacon', 'Бургеры', 300, '', {
+    nameEn: 'Beef Smash Burger with Bacon', weight: '300 г', composition: 'Булочка бриошь, две smash-котлеты из говядины, сыр чеддер, копчёный бекон, маринованные огурцы, красный лук, фирменный соус.', image: null }),
+  m('Beef smash burger с халапеньо', 'Бургеры', 300, '', {
+    nameEn: 'Beef Smash Burger with Jalapeño', weight: '300 г', composition: 'Булочка бриошь, две smash-котлеты из говядины, сыр чеддер, халапеньо, фирменный соус.', image: null }),
+  m('Beef mushroom burger', 'Бургеры', 300, '', {
+    nameEn: 'Beef Mushroom Burger', weight: '300 г', composition: 'Булочка бриошь, две smash-котлеты из говядины, сыр чеддер, творожный сыр, шампиньоны, фирменный соус.', image: null }),
   m('Beef Burger', 'Бургеры', 300, '', {
-    nameEn: 'Beef Burger', weight: '300 г', composition: 'булочка бриошь, котлета из говядины, помидор, карамелизированный лук, копчёный бекон, салат айсберг, фирменный соус', image: null }),
+    nameEn: 'Beef Burger', weight: '300 г', composition: 'Булочка бриошь, котлета из говядины, помидор, карамелизированный лук, копчёный бекон, салат айсберг, фирменный соус.', image: null }),
   m('Beef Cheeseburger', 'Бургеры', 300, '', {
-    nameEn: 'Beef Cheeseburger', weight: '300 г', composition: 'булочка бриошь, котлета из говядины, сыр чеддер, помидор, маринованный огурец, салат айсберг, фирменный соус', image: null }),
-  m('Pulled Pork Burger', 'Бургеры', 300, '', {
-    nameEn: 'Pulled Pork Burger', weight: '300 г', composition: 'булочка бриошь, рваная свинина, сыр чеддер, сыр пармезан, маринованный огурец, фирменный соус', image: null }),
-  m('Chicken Mushroom Burger', 'Бургеры', 250, '', {
-    nameEn: 'Chicken Mushroom Burger', weight: '270 г', composition: 'булочка бриошь, мясо курицы, сыр чеддер, творожный сыр, шампиньоны, красный лук, салат айсберг, фирменный соус', image: null }),
-  m('Chicken Burger with Jalapeño', 'Бургеры', 250, '', {
-    nameEn: 'Chicken Burger with Jalapeño', weight: '270 г', composition: 'булочка бриошь, мясо курицы, сыр чеддер, маринованный огурец, салат айсберг, халапеньо, фирменный соус', image: null }),
-  m('Chicken Cheese Burger', 'Бургеры', 250, '', {
-    nameEn: 'Chicken Cheese Burger', weight: '270 г', composition: 'булочка бриошь, мясо курицы, сыр чеддер, сыр моцарелла, салат айсберг, маринованный огурец, фирменный соус', image: null }),
+    nameEn: 'Beef Cheeseburger', weight: '300 г', composition: 'Булочка бриошь, котлета из говядины, сыр чеддер, помидор, маринованный огурец, салат айсберг, фирменный соус.', image: null }),
+  m('Pulled pork burger', 'Бургеры', 300, '', {
+    nameEn: 'Pulled Pork Burger', weight: '300 г', composition: 'Булочка бриошь, рваная свинина, сыр чеддер, сыр пармезан, маринованный огурец, фирменный соус.', image: null }),
+  m('Chicken mushroom burger', 'Бургеры', 250, '', {
+    nameEn: 'Chicken Mushroom Burger', weight: '270 г', composition: 'Булочка бриошь, мясо курицы, сыр чеддер, творожный сыр, шампиньоны, красный лук, салат айсберг, фирменный соус.', image: null }),
+  m('Chicken burger с халапеньо', 'Бургеры', 250, '', {
+    nameEn: 'Chicken Burger with Jalapeño', weight: '270 г', composition: 'Булочка бриошь, мясо курицы, сыр чеддер, маринованный огурец, салат айсберг, халапеньо, фирменный соус.', image: null }),
+  m('Chicken cheese burger', 'Бургеры', 250, '', {
+    nameEn: 'Chicken Cheese Burger', weight: '270 г', composition: 'Булочка бриошь, мясо курицы, сыр чеддер, сыр моцарелла, салат айсберг, маринованный огурец, фирменный соус.', image: null }),
 
   // ----- ЕДА · Тайская кухня -----
   // Вес вынесен в поле weight (в печатной карте он отдельной колонкой),
   // поэтому из названий убран — см. MENU_RENAME_TO.
   m('Гребешки на гриле с чесночно-сливочным соусом', 'Тайская кухня', 350, '', {
-    nameEn: 'Grilled Scallops with Creamy Garlic Sauce', weight: '150 г', composition: 'гребешки, спаржа, мини-кукуруза, болгарский перец, сливочное масло, чеснок, сливки, оливковое масло, соль, перец, съедобные цветы и травы', image: null }),
+    nameEn: 'Grilled Scallops with Creamy Garlic Sauce', weight: '150 г', composition: 'Гребешки, спаржа, мини-кукуруза, болгарский перец, сливочное масло, чеснок, сливки, оливковое масло, соль, перец, съедобные цветы и травы.', image: null }),
   m('Креветки и морепродукты на горячей сковороде', 'Тайская кухня', 340, '', {
-    nameEn: 'Prawns and Seafood on a Sizzling Skillet', weight: '400 г', composition: 'речные креветки, кальмар, мидии, сладкая кукуруза, болгарский перец, лимон, сливочное масло, чеснок, оливковое масло, соль, чёрный перец, кинза', image: null }),
-  m('Хор Мок Талай — карри с морепродуктами в кокосе', 'Тайская кухня', 280, 'Подаётся в молодом кокосе.', {
-    nameEn: 'Hor Mok Talay — Seafood Curry in a Young Coconut', weight: '220 г', composition: 'креветки, кальмар, филе рыбы, мякоть молодого кокоса, кокосовое молоко, яйцо, красная паста карри, рыбный соус, пальмовый сахар, листья каффир-лайма, красный чили, тайский базилик, кокосовые сливки', image: null }),
+    nameEn: 'Prawns and Seafood on a Sizzling Skillet', weight: '400 г', composition: 'Речные креветки, кальмар, мидии, сладкая кукуруза, болгарский перец, лимон, сливочное масло, чеснок, оливковое масло, соль, чёрный перец, кинза.', image: null }),
+  m('Хор Мок Талай - морепродукты с карри в кокосе', 'Тайская кухня', 280, 'Подаётся в молодом кокосе.', {
+    nameEn: 'Hor Mok Talay - Seafood Curry in Coconut', weight: '220 г', composition: 'Креветки, кальмар, филе рыбы, мякоть молодого кокоса, кокосовое молоко, яйцо, красная карри-паста, рыбный соус, пальмовый сахар, листья каффир-лайма, красный чили, тайский базилик, кокосовые сливки. Подаётся в молодом кокосе.', image: null }),
   m('Пла Кунг — острый тайский салат с креветками', 'Тайская кухня', 280, '', {
     nameEn: 'Pla Goong — Spicy Thai Shrimp Salad', weight: '300 г', composition: 'креветки, лемонграсс, шалот, чили птичий глаз, кулантро, зелёный лук, мята; заправка: рыбный соус, сок лайма, сахар, паста чили', image: null }),
   m('Намток Кор Му — острый салат из свиной шеи', 'Тайская кухня', 240, '', {
     nameEn: 'Nam Tok Kor Moo — Spicy Grilled Pork Neck Salad', weight: '200 г', composition: 'свиная шея на гриле, кулантро, шалот, зелёный лук; заправка: рыбный соус, сок лайма, молотый чили, обжаренная рисовая мука, глутамат натрия', image: null }),
   m('Сом Там Тай', 'Тайская кухня', 250, '', {
-    nameEn: 'Som Tam Thai', weight: '300 г', composition: 'зелёная папайя, сушёные креветки, молотый арахис, помидоры черри, чили, съедобные цветы; соус: тамариндовая паста, рыбный соус, пальмовый сахар, сок лайма', image: null }),
+    nameEn: 'Som Tam Thai', weight: '300 г', composition: 'Зелёная папайя, сушёные креветки, молотый арахис, помидоры черри, чили, съедобные цветы. Соус: тамариндовая паста, рыбный соус, пальмовый сахар, сок лайма.', image: null }),
   m('Том Ям Кунг', 'Тайская кухня', 230, '', {
     nameEn: 'Tom Yum Kung', weight: '400 г', composition: 'Белые креветки, грибы, галангал, лемонграсс, листья каффир-лайма, шалот. Соус: тамариндовая паста, рыбный соус, пальмовый сахар, сок лайма, чили-масло, кокосовое молоко.', image: null }),
   m('Пад Тай с креветками', 'Тайская кухня', 200, '', {
-    nameEn: 'Pad Thai with Shrimp', weight: '300 г', composition: 'креветки, рисовая лапша, яйцо, тофу, сладкая маринованная редька, дроблёный арахис, китайский лук, ростки фасоли; соус: тамаринд, рыбный соус, пальмовый сахар, сладкий чили, чили-масло', image: null }),
+    nameEn: 'Pad Thai with Shrimp', weight: '300 г', composition: 'Креветки, рисовая лапша, яйцо, тофу, сладкая редька, дроблёный арахис, китайский лук, ростки фасоли. Соус: тамаринд, рыбный соус, пальмовый сахар, сладкий чили, чили-масло.', image: null }),
   m('Жаренный рис в ананасе', 'Тайская кухня', 180, '', {
-    nameEn: 'Pineapple Fried Rice', weight: '350 г', composition: 'креветки, охлаждённый рис, ананас, яйцо, лук, зелёный лук, изюм, кешью, масло; приправы: куркума, устричный соус, светлый соевый соус, рыбный соус', image: null }),
+    nameEn: 'Pineapple Fried Rice', weight: '350 г', composition: 'Креветки, охлаждённый рис, ананас, яйцо, лук, зелёный лук, изюм, кешью, масло. Приправы: куркума, устричный соус, светлый соевый соус, рыбный соус.', image: null }),
   // Карточка повара (Александр, WhatsApp), 2026-09-16.
-  m('Кау Пад Тай — жареный рис с курицей', 'Тайская кухня', 150, '', {
-    nameEn: 'Khao Pad Thai — Fried Rice with Chicken', weight: '300 г', composition: 'рис, курица, кукуруза, зелёный горошек, морковь, яйцо, чеснок, лук, лайм', image: null }),
+  m('Кау Пад Тай', 'Тайская кухня', 150, '', {
+    nameEn: 'Khao Pad Thai — Fried Rice with Chicken', weight: '300 г', composition: 'Рис, курица, кукуруза, зелёный горошек, морковь, яйцо, чеснок, лук, лайм.', image: null }),
   m('Капуста с рыбным соусом', 'Тайская кухня', 120, '', {
     nameEn: 'Cabbage with Fish Sauce', weight: '250 г', composition: 'капуста, рыбный соус, чеснок', image: null }),
   // Позиции нет в печатной карте — оставлена как есть до решения по ней.
@@ -288,136 +288,136 @@ export const menu = [
   m('Салат Луи с креветками', 'Салаты', 260, 'Фирменный салат шефа.', {
     nameEn: 'Shrimp Louie — GROT Chef’s Special', weight: '300 г', composition: 'отварные креветки, микс салатных листьев, авокадо, спаржа, помидоры черри, огурец, редис, яйцо, лимон; соус Луи: майонез, кетчуп, чили-соус, лимонный сок, вустерский соус, рубленый корнишон, паприка', image: null }),
   m('Плейбой', 'Салаты', 240, '', {
-    nameEn: 'Playboy Salad', weight: '350 г', composition: 'куриные сердечки, солёные огурцы, лук, майонез, растительное масло', image: null }),
+    nameEn: 'Playboy Salad', weight: '350 г', composition: 'Куриные сердечки, маринованные огурцы, репчатый лук, майонез, растительное масло.', image: null }),
   m('Нисуаз с тунцом и анчоусами', 'Салаты', 220, '', {
     nameEn: 'Niçoise Salad with Tuna & Anchovies', weight: '200 г', composition: 'салат, консервированный тунец, помидоры черри, перепелиные яйца, стручковая фасоль, молодой картофель, оливки, красный лук; заправка: оливковое масло, дижонская горчица, бальзамический уксус, анчоусы', image: null }),
-  m('Аджапсандал', 'Салаты', 220, '', {
-    nameEn: 'Ajapsandali', weight: '250 г', composition: 'баклажан, болгарский перец, помидоры, чеснок, зелень (кинза, петрушка), гранатовый соус', image: null }),
+  m('Аджапсандал', 'Салаты', 250, '', {
+    nameEn: 'Ajapsandali', weight: '250 г', composition: 'Баклажаны, болгарский перец, помидоры, чеснок, кинза, петрушка, гранатовый соус.', image: null }),
   m('Вальдорф', 'Салаты', 190, '', {
     nameEn: 'Waldorf Salad', weight: '220 г', composition: 'куриное филе, виноград без косточек, грецкие орехи, яблоки, стебли сельдерея, салат; заправка: майонез, лимонный сок, чёрный перец', image: null }),
-  m('Цезарь', 'Салаты', 180, '', {
-    nameEn: 'Caesar Salad', weight: '300 г', composition: 'салат айсберг, куриное филе, помидоры черри, сухарики, пармезан, чеснок; заправка: оливковое масло, пармезан, яйцо, горчица, чеснок, сахар', image: null }),
+  m('Цезарь', 'Салаты', 300, '', {
+    nameEn: 'Caesar Salad', weight: '250 г', composition: 'Салат айсберг, куриное филе, помидоры черри, гренки, пармезан, чеснок, фирменный соус.', image: null }),
   m('Салат из свежей тыквы', 'Салаты', 140, '', {
-    nameEn: 'Fresh Pumpkin Salad', weight: '160 г', composition: 'тыква, морковь, салат, яблоко, гранат; заправка: оливковое масло, красный винный уксус, мёд', image: null }),
-  m('Салат огурец, помидор, болгарский перец', 'Салаты', 120, '', {
-    nameEn: 'Cucumber, Tomato & Bell Pepper Salad', weight: '250 г', composition: 'помидор, огурец, болгарский перец, лук, оливки, зелень (укроп, петрушка, зелёный лук), оливковое масло, сушёные специи', image: null }),
+    nameEn: 'Fresh Pumpkin Salad', weight: '160 г', composition: 'Тыква, морковь, листья салата, яблоки, гранат. Заправка: оливковое масло, красный винный уксус, мёд.', image: null }),
+  m('Овощной салат с болгарским перцем', 'Салаты', 120, '', {
+    nameEn: 'Vegetable & Bell Pepper Salad', weight: '250 г', composition: 'Огурцы, помидоры, болгарский перец, зелень, оливковое масло, бальзамический уксус.', image: null }),
   m('Битые огурцы', 'Салаты', 100, '', {
     nameEn: 'Smashed Cucumber Salad', weight: '200 г', composition: 'огурец, зелёный лук, кинза; маринад: чеснок, имбирь, чёрный перец, соевый соус, сахар, растительное масло, яблочный уксус', image: null }),
   m('Витаминный', 'Салаты', 100, '', {
-    nameEn: 'Vitamin Salad', weight: '150 г', composition: 'капуста, морковь, сахар, соль, уксус, растительное масло', image: null }),
+    nameEn: 'Vitamin Salad', weight: '150 г', composition: 'Капуста, морковь, сахар, соль, уксус, растительное масло.', image: null }),
 
   // ----- ЕДА · Закуски к пиву -----
   m('Копчёные свиные уши', 'Рыбные и мясные закуски', 300, '', {
-    nameEn: 'Smoked Pork Ears', weight: '100 г', composition: 'свиные уши, чеснок, специи', image: null }),
+    nameEn: 'Smoked Pork Ears', weight: '100 г', composition: 'Свиные уши, чеснок, специи.', image: null }),
   m('Ржаные сухарики', 'Горячие закуски', 60, 'В ассортименте.', {
-    nameEn: 'Assorted Rye Croutons', weight: '60 г', composition: 'в ассортименте', image: null }),
+    nameEn: 'Assorted Rye Croutons', weight: '60 г', composition: 'В ассортименте.', image: null }),
   m('Вяленая говядина', 'Рыбные и мясные закуски', 200, 'Домашняя вяленая говядина — насыщенный вкус, идеально к пиву.', {
-    nameEn: 'Beef Jerky', weight: '50 г', composition: 'говядина, соль, специи', image: null }),
+    nameEn: 'Beef Jerky', weight: '50 г', composition: 'Говядина, соль, специи.', image: null }),
   m('Луковые кольца', 'Горячие закуски', 140, '', {
-    nameEn: 'Onion Rings', weight: '100 г', composition: 'лук, панировка, специи', image: null }),
+    nameEn: 'Onion Rings', weight: '100 г', composition: 'Лук, панировка, специи.', image: null }),
   m('Сырные палочки', 'Горячие закуски', 60, 'Пармезановые сырные снеки Regale в ассортименте: классические, с розмарином, с трюфелем, с орегано.', {
-    nameEn: 'Regale Parmesan Cheese Snacks', weight: '2 шт.', composition: 'пармезан; вкусы: классический, розмарин, трюфель, орегано', image: null }),
-  m('Соломка копчёная чечил «паутинка»', 'Сырные закуски', 120, '', {
-    nameEn: 'Smoked Chechil Cheese Strings', weight: '30 г', image: null }),
-  m('Соломка белая чечил «паутинка»', 'Сырные закуски', 120, '', {
-    nameEn: 'White Chechil Cheese Strings', weight: '30 г', image: null }),
+    nameEn: 'Regale Parmesan Cheese Snacks', weight: '2 шт.', composition: 'Пармезановые сырные снеки Regale в ассортименте: классические, с розмарином, с трюфелем, с орегано.', image: null }),
+  m('Соломка копчёная — чечил «Паутинка»', 'Сырные закуски', 120, '', {
+    composition: 'Копчёный сыр чечил.', nameEn: 'Smoked Chechil Cheese Strings', weight: '30 г', image: null }),
+  m('Соломка белая — чечил «Паутинка»', 'Сырные закуски', 120, '', {
+    composition: 'Белый сыр чечил.', nameEn: 'White Chechil Cheese Strings', weight: '30 г', image: null }),
   m('Соломка рыбная вяленая', 'Закуски к пиву', 130, '', {
     nameEn: 'Dried Fish Strings', weight: '50 г', image: null }),
   m('Картофель фри', 'Гарниры', 100, 'Хрустящая золотистая картошка фри с солью.', {
-    nameEn: 'French Fries', weight: '100 г', composition: 'картофель, масло, соль', image: null }),
+    nameEn: 'French Fries', weight: '100 г', composition: 'Картофель, растительное масло, соль.', image: null }),
   m('Креветки варёные в пиве (250 г)', 'Закуски к пиву', 350, '', { nameEn: 'Beer-Boiled Shrimp (250 g)', image: null }),
   m('Пита (лепёшка)', 'Гарниры', 60, 'Свежая лепёшка, выпеченная до румяной корочки.', {
-    nameEn: 'Pita Flatbread', composition: 'мука, вода, дрожжи, соль', image: null }),
+    nameEn: 'Pita Flatbread', composition: 'Пшеничная лепёшка.', image: null }),
 
   // ----- НАПИТКИ · Бутылочное пиво -----
   m('Weihenstephaner Original Helles', 'Бутылочное пиво', 190, 'Мягкое, лёгкое и освежающее.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', popular: true, image: '/menu/weihenstephaner-helles.jpg' }),
-  m('Weihenstephaner Hefe Weissbier', 'Бутылочное пиво', 190, 'Натурально мутное с фруктовым ароматом.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/weihenstephaner-hefe.jpg' }),
-  m('Weihenstephaner Hefeweissbier Dunkel', 'Бутылочное пиво', 190, 'Тёмное нефильтрованное пшеничное.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: null }),
-  m('Erdinger Weissbier', 'Бутылочное пиво', 220, 'Освежающее, фруктовое и насыщенное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', popular: true, image: '/menu/erdinger-weissbier-bottle.jpg' }),
-  m('Erdinger Dunkel', 'Бутылочное пиво', 220, 'Солодовое и мягкое, с богатым вкусом.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный солод, хмель', image: '/menu/erdinger-dunkel-bottle.jpg' }),
-  m('Krombacher Weizen', 'Бутылочное пиво', 200, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', nameEn: 'Krombacher Weizen', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: null, isNew: true }),
-  m('Paulaner Weissbier Dunkel', 'Бутылочное пиво', 240, 'Солодовое, мягкое, с нотами карамели.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/paulaner-weissbier-dunkel.jpg' }),
-  m('Paulaner Hefe Weissbier', 'Бутылочное пиво', 240, 'Лёгкое, фруктовое и натурально мутное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/paulaner-hefe-bottle.jpg' }),
-  m('Paulaner Münchner Hell Lager', 'Бутылочное пиво', 240, 'Светлый мюнхенский лагер.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
-  m('Hofbräu Münchner Weisse', 'Бутылочное пиво', 230, 'Яркое, мягкое и идеально сбалансированное.', { group: 'drinks', weight: '0.5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/hofbrau-munchner-weisse.jpg' }),
-  m('Hofbräu Schwarze Weisse', 'Бутылочное пиво', 210, 'Полнотелое, со вкусом солода и карамели.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/hofbrau-schwarze-weisse.jpg' }),
-  m('Arcobrau Urfass Lager', 'Бутылочное пиво', 210, 'Светлый немецкий лагер.', { group: 'drinks', weight: '0.5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
-  m('Franziskaner Dunkel', 'Бутылочное пиво', 190, 'Солодовое, мягкое и насыщенное.', { group: 'drinks', weight: '0.5 л', style: 'Dark Wheat Beer', composition: 'тёмный солод, хмель', image: '/menu/franziskaner-dunkel.jpg' }),
-  m('Bitburger Beer 0.0%', 'Бутылочное пиво', 180, 'Немецкий безалкогольный пилснер.', { group: 'drinks', weight: '0.33 л', style: 'Alcohol-Free Pilsner', composition: 'светлый солод, хмель', image: null }),
+  m('Weihenstephaner Hefe Weissbier', 'Бутылочное пиво', 190, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/weihenstephaner-hefe.jpg' }),
+  m('Weihenstephaner Hefeweissbier Dunkel', 'Бутылочное пиво', 190, 'Немецкое тёмное пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: null }),
+  m('Erdinger Weissbier', 'Бутылочное пиво', 220, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', popular: true, image: '/menu/erdinger-weissbier-bottle.jpg' }),
+  m('Erdinger Dunkel', 'Бутылочное пиво', 220, 'Баварское тёмное пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Dark Wheat Beer', composition: 'тёмный солод, хмель', image: '/menu/erdinger-dunkel-bottle.jpg' }),
+  m('Krombacher Weizen', 'Бутылочное пиво', 200, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', nameEn: 'Krombacher Weizen', weight: '0,5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: null, isNew: true }),
+  m('Paulaner Weissbier Dunkel', 'Бутылочное пиво', 240, 'Немецкое тёмное пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/paulaner-weissbier-dunkel.jpg' }),
+  m('Paulaner Hefe Weissbier', 'Бутылочное пиво', 240, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/paulaner-hefe-bottle.jpg' }),
+  m('Paulaner Münchner Hell Lager', 'Бутылочное пиво', 240, 'Немецкий светлый мюнхенский лагер.', { group: 'drinks', weight: '0,5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
+  m('Hofbräu Münchner Weisse', 'Бутылочное пиво', 230, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/hofbrau-munchner-weisse.jpg' }),
+  m('Hofbräu Schwarze Weisse', 'Бутылочное пиво', 210, 'Немецкое тёмное пшеничное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Dark Wheat Beer', composition: 'тёмный пшеничный солод, хмель', image: '/menu/hofbrau-schwarze-weisse.jpg' }),
+  m('Arcobrau Urfass Lager', 'Бутылочное пиво', 210, 'Немецкий светлый лагер.', { group: 'drinks', weight: '0,5 л', style: 'Pale Lager', composition: 'светлый солод, хмель', image: null }),
+  m('Franziskaner Dunkel', 'Бутылочное пиво', 190, 'Немецкое тёмное пшеничное пиво.', { group: 'drinks', weight: '0,5 л', style: 'Dark Wheat Beer', composition: 'тёмный солод, хмель', image: '/menu/franziskaner-dunkel.jpg' }),
+  m('Bitburger Beer 0.0% (безалкогольное)', 'Бутылочное пиво', 180, 'Немецкий безалкогольный пилснер.', { group: 'drinks', weight: '0,33 л', style: 'Alcohol-Free Pilsner', composition: 'светлый солод, хмель', image: null }),
   // Сняты с меню 2026-08-28 (см. MENU_RETIRED): в карте и списке кухни их нет.
   // Позиции не удаляются — история заказов и отчёты на них ссылаются.
   m('Franziskaner Weissbier', 'Бутылочное пиво', 190, 'Классическое немецкое пшеничное — мягкое и фруктовое.', { group: 'drinks', style: 'Wheat Beer', composition: 'пшеничный солод, хмель', image: '/menu/franziskaner-weissbier.jpg' }),
   m('Guinness Draught Stout (банка)', 'Бутылочное пиво', 280, '', { group: 'drinks', nameEn: 'Guinness Draught Stout (can)', image: null }),
   // ----- НАПИТКИ · Сидр -----
-  m('Moose Craft Cider', 'Бутылочное пиво', 100, 'Хрустящий, освежающий и натурально вкусный.', { group: 'drinks', weight: '0.33 л', style: 'Apple Cider', composition: 'тайский яблочный сидр', popular: true, image: '/menu/moose-craft-cider.jpg' }),
+  m('Moose Craft Cider', 'Бутылочное пиво', 100, 'Тайский крафтовый яблочный сидр.', { group: 'drinks', weight: '0,33 л', style: 'Apple Cider', composition: 'тайский яблочный сидр', popular: true, image: '/menu/moose-craft-cider.jpg' }),
 
   // ----- НАПИТКИ · Разливное пиво -----
-  m('Weihenstephaner Original Helles (разливное)', 'Разливное пиво', 230, 'Светлый немецкий лагер.', { group: 'drinks', nameEn: 'Weihenstephaner Original Helles (draft)', weight: '0.5 л', style: 'Pale Lager', image: null }),
-  m('Arcobrau Urfass (разливное)', 'Разливное пиво', 230, 'Светлое немецкое пиво.', { group: 'drinks', nameEn: 'Arcobrau Urfass (draft)', weight: '0.5 л', style: 'Pale Beer', image: null }),
-  m('Hofbräu Original Münchner Hell (разливное)', 'Разливное пиво', 260, 'Светлый немецкий лагер.', { group: 'drinks', nameEn: 'Hofbräu Original Münchner Hell (draft)', weight: '0.5 л', style: 'Pale Lager', image: null }),
-  m('Paulaner Hefe Weissbier (разливное)', 'Разливное пиво', 260, 'Немецкое светлое нефильтрованное пшеничное.', { group: 'drinks', nameEn: 'Paulaner Hefe Weissbier (draft)', weight: '0.5 л', style: 'Wheat Beer', image: null }),
+  m('Weihenstephaner Original Helles (разливное)', 'Разливное пиво', 230, 'Немецкий светлый лагер.', { group: 'drinks', nameEn: 'Weihenstephaner Original Helles (draft)', weight: '0,5 л', style: 'Pale Lager', image: null }),
+  m('Arcobrau Urfass (разливное)', 'Разливное пиво', 230, 'Немецкий светлый лагер.', { group: 'drinks', nameEn: 'Arcobrau Urfass (draft)', weight: '0,5 л', style: 'Pale Beer', image: null }),
+  m('Hofbräu Original Münchner Hell (разливное)', 'Разливное пиво', 260, 'Немецкий светлый лагер.', { group: 'drinks', nameEn: 'Hofbräu Original Münchner Hell (draft)', weight: '0,5 л', style: 'Pale Lager', image: null }),
+  m('Paulaner Hefe Weissbier (разливное)', 'Разливное пиво', 260, 'Немецкое светлое пшеничное нефильтрованное пиво.', { group: 'drinks', nameEn: 'Paulaner Hefe Weissbier (draft)', weight: '0,5 л', style: 'Wheat Beer', image: null }),
   m('Paulaner Dunkel Weissbier (разливное)', 'Разливное пиво', 260, 'Немецкое тёмное пшеничное нефильтрованное пиво.', {
-    group: 'drinks', nameEn: 'Paulaner Dunkel Weissbier (draft)', weight: '0.5 л', style: 'Dark Wheat Beer', image: '/menu/paulaner-dunkel-draft.jpg' }),
-  m('Erdinger Dunkel (разливное)', 'Разливное пиво', 230, 'Немецкое тёмное пшеничное.', { group: 'drinks', nameEn: 'Erdinger Dunkel (draft)', weight: '0.4 л', style: 'Dark Wheat Beer', image: null }),
+    group: 'drinks', nameEn: 'Paulaner Dunkel Weissbier (draft)', weight: '0,5 л', style: 'Dark Wheat Beer', image: '/menu/paulaner-dunkel-draft.jpg' }),
+  m('Erdinger Dunkel (разливное)', 'Разливное пиво', 230, 'Немецкое тёмное пшеничное пиво.', { group: 'drinks', nameEn: 'Erdinger Dunkel (draft)', weight: '0,4 л', style: 'Dark Wheat Beer', image: null }),
   m('Бельгийское нефильтрованное (разливное)', 'Разливное пиво', 190, 'Светлое нефильтрованное.', { group: 'drinks', nameEn: 'Belgian Unfiltered Beer (draft)', weight: '0.4 л', style: 'Pale Unfiltered', image: null }),
   m('Ирландский эль (разливное)', 'Разливное пиво', 120, 'Традиционный ирландский эль.', { group: 'drinks', nameEn: 'Irish Ale (draft)', weight: '0.4 л', style: 'Ale', image: null }),
-  m('Жигулёвское (разливное)', 'Разливное пиво', 160, 'Светлый лагер.', { group: 'drinks', nameEn: 'Zhigulevskoye (draft)', weight: '0.4 л', style: 'Pale Lager', image: null }),
-  m('Krombacher Pils (разливное)', 'Разливное пиво', 220, 'Классический немецкий пилснер с чистым освежающим вкусом.', {
-    group: 'drinks', nameEn: 'Krombacher Pils (draft)', weight: '0.5 л', style: 'Pilsner', image: '/menu/krombacher-pils-draft.png', isNew: true }),
+  m('Жигулёвское (разливное)', 'Разливное пиво', 160, 'Светлый лагер.', { group: 'drinks', nameEn: 'Zhigulevskoye (draft)', weight: '0,4 л', style: 'Pale Lager', image: null }),
+  m('Krombacher Pils (разливное)', 'Разливное пиво', 220, 'Немецкий светлый пилснер.', {
+    group: 'drinks', nameEn: 'Krombacher Pils (draft)', weight: '0,5 л', style: 'Pilsner', image: '/menu/krombacher-pils-draft.png', isNew: true }),
 
   // ----- НАПИТКИ · Винная карта -----
   // Раздела нет в присланной печатной карте — прайс как был.
   // Названия — марки, поэтому name и nameEn совпадают (как у пива).
-  m('Prosecco', 'Вино', 1500, 'Игристое сухое — лёгкое, с тонкими пузырьками.', { group: 'drinks', nameEn: 'Prosecco', style: 'Sparkling', image: null }),
-  m('Riesling', 'Вино', 1200, 'Белое — ароматное, со свежей кислотностью.', { group: 'drinks', nameEn: 'Riesling', style: 'White', image: null }),
-  m('Moscato d’Asti', 'Вино', 1500, 'Игристое сладкое — лёгкое, с ароматом муската.', { group: 'drinks', nameEn: 'Moscato d’Asti', style: 'Sparkling Sweet', image: null }),
-  m('Contarini Prosecco DOC Treviso Millesimato Extra Dry', 'Вино', 1450, 'Игристое экстра-драй из Тревизо.', { group: 'drinks', nameEn: 'Contarini Prosecco DOC Treviso Millesimato Extra Dry', style: 'Sparkling', image: null }),
-  m('Les Pins d’Aubane Rosé de France', 'Вино', 700, 'Розовое сухое — свежее и лёгкое.', { group: 'drinks', nameEn: 'Les Pins d’Aubane Rosé de France', style: 'Rosé', image: null }),
-  m('Les Solstices Blanc de France', 'Вино', 750, 'Белое сухое — мягкое и сбалансированное.', { group: 'drinks', nameEn: 'Les Solstices Blanc de France', style: 'White', image: null }),
-  m('Immortale Blanc de Blancs Organic Wine', 'Вино', 1950, 'Органическое белое — чистый вкус и долгое послевкусие.', { group: 'drinks', nameEn: 'Immortale Blanc de Blancs Organic Wine', style: 'White Organic', image: null }),
-  m('Fournier Cidre de Normandie Doux 2.5%', 'Вино', 550, 'Нормандский сидр — сладкий, лёгкий, 2.5%.', { group: 'drinks', nameEn: 'Fournier Cidre de Normandie Doux 2.5%', style: 'Cider', image: null }),
-  m('Grande Alberone Rosso Vino d’Italia', 'Вино', 1300, 'Красное — насыщенное, с бархатистым телом.', { group: 'drinks', nameEn: 'Grande Alberone Rosso Vino d’Italia', style: 'Red', image: null }),
-  m('Les Solstices Rouge de France Cuvée Tradition', 'Вино', 750, 'Красное сухое — мягкие танины, ягодный тон.', { group: 'drinks', nameEn: 'Les Solstices Rouge de France Cuvée Tradition', style: 'Red', image: null }),
-  m('Correa Familia Lisoni Sauvignon Blanc Estate Bottled', 'Вино', 750, 'Белое сухое — цитрусовое и освежающее.', { group: 'drinks', nameEn: 'Correa Familia Lisoni Sauvignon Blanc Estate Bottled', style: 'White', image: null }),
-  m('Birchgrove Bird’s Block Cuvée Inspiring Red', 'Вино', 650, 'Красное — фруктовое, питкое.', { group: 'drinks', nameEn: 'Birchgrove Bird’s Block Cuvée Inspiring Red', style: 'Red', image: null }),
-  m('4 Diablos Carménère Central Valley', 'Вино', 650, 'Красное чилийское карменер — пряное и плотное.', { group: 'drinks', nameEn: '4 Diablos Carménère Central Valley', style: 'Red', image: null }),
-  m('Puntí Ferrer Limited Edition Sauvignon Blanc', 'Вино', 750, 'Белое сухое — яркое, с травяными нотами.', { group: 'drinks', nameEn: 'Puntí Ferrer Limited Edition Sauvignon Blanc', style: 'White', image: null }),
-  m('Grande Alberone Moscato Spumante Dolce', 'Вино', 1600, 'Игристое сладкое москато — десертное.', { group: 'drinks', nameEn: 'Grande Alberone Moscato Spumante Dolce', style: 'Sparkling Sweet', image: null }),
+  m('Prosecco', 'Вино', 1500, 'Сухое итальянское игристое вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Prosecco', style: 'Sparkling', image: null }),
+  m('Riesling', 'Вино', 1200, 'Белое вино из винограда Рислинг.', { weight: 'бутылка', group: 'drinks', nameEn: 'Riesling', style: 'White', image: null }),
+  m('Moscato d’Asti', 'Вино', 1500, 'Сладкое ароматное игристое вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Moscato d’Asti', style: 'Sparkling Sweet', image: null }),
+  m('Contarini Prosecco DOC Treviso Millesimato Extra Dry', 'Вино', 1450, 'Итальянское игристое вино Extra Dry.', { weight: 'бутылка', group: 'drinks', nameEn: 'Contarini Prosecco DOC Treviso Millesimato Extra Dry', style: 'Sparkling', image: null }),
+  m('Les Pins d’Aubane Rosé de France', 'Вино', 700, 'Розовое французское вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Les Pins d’Aubane Rosé de France', style: 'Rosé', image: null }),
+  m('Les Solstices Blanc de France', 'Вино', 750, 'Белое французское вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Les Solstices Blanc de France', style: 'White', image: null }),
+  m('Immortale Blanc de Blancs Organic Wine', 'Вино', 1950, 'Органическое игристое белое вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Immortale Blanc de Blancs Organic Wine', style: 'White Organic', image: null }),
+  m('Fournier Cidre de Normandie Doux 2.5%', 'Вино', 550, 'Сладкий нормандский сидр, 2,5%.', { weight: 'бутылка', group: 'drinks', nameEn: 'Fournier Cidre de Normandie Doux 2.5%', style: 'Cider', image: null }),
+  m('Grande Alberone Rosso Vino d’Italia', 'Вино', 1300, 'Красное вино Италии.', { weight: 'бутылка', group: 'drinks', nameEn: 'Grande Alberone Rosso Vino d’Italia', style: 'Red', image: null }),
+  m('Les Solstices Rouge de France Cuvée Tradition', 'Вино', 750, 'Красное французское вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Les Solstices Rouge de France Cuvée Tradition', style: 'Red', image: null }),
+  m('Correa Familia Lisoni Sauvignon Blanc Estate Bottled', 'Вино', 750, 'Белое вино Sauvignon Blanc.', { weight: 'бутылка', group: 'drinks', nameEn: 'Correa Familia Lisoni Sauvignon Blanc Estate Bottled', style: 'White', image: null }),
+  m('Birchgrove Bird’s Block Cuvée Inspiring Red', 'Вино', 650, 'Красное вино.', { weight: 'бутылка', group: 'drinks', nameEn: 'Birchgrove Bird’s Block Cuvée Inspiring Red', style: 'Red', image: null }),
+  m('4 Diablos Carménère Central Valley', 'Вино', 650, 'Красное вино Carmenere.', { weight: 'бутылка', group: 'drinks', nameEn: '4 Diablos Carménère Central Valley', style: 'Red', image: null }),
+  m('Puntí Ferrer Limited Edition Sauvignon Blanc', 'Вино', 750, 'Белое вино Sauvignon Blanc.', { weight: 'бутылка', group: 'drinks', nameEn: 'Puntí Ferrer Limited Edition Sauvignon Blanc', style: 'White', image: null }),
+  m('Grande Alberone Moscato Spumante Dolce', 'Вино', 1600, 'Сладкое игристое вино Москато.', { weight: 'бутылка', group: 'drinks', nameEn: 'Grande Alberone Moscato Spumante Dolce', style: 'Sparkling Sweet', image: null }),
 
   // Вино на розлив (wine on tap) — та же категория «Вино», формат вынесен в название.
-  m('Mont Clair White Celebration (розлив)', 'Вино', 150, '', { group: 'drinks', nameEn: 'Mont Clair White Celebration (on tap)', image: null }),
-  m('Mont Clair Red Celebration (розлив)', 'Вино', 150, '', { group: 'drinks', nameEn: 'Mont Clair Red Celebration (on tap)', image: null }),
+  m('Mont Clair White Celebration (розлив)', 'Вино', 150, 'Белое вино, розлив.', { weight: 'бокал', group: 'drinks', nameEn: 'Mont Clair White Celebration (on tap)', image: null }),
+  m('Mont Clair Red Celebration (розлив)', 'Вино', 150, 'Красное вино, розлив.', { weight: 'бокал', group: 'drinks', nameEn: 'Mont Clair Red Celebration (on tap)', image: null }),
 
   // ----- НАПИТКИ · Крепкий алкоголь -----
   // В печатной карте у каждой марки две цены: шот 30 мл и бутылка.
   // Позиция в системе одна цена = одна строка, поэтому формат вынесен в название.
   m('Sang Som Rum (шот 30 мл)', 'Крепкий алкоголь', 80, 'Тайский ром.', { group: 'drinks', nameEn: 'Sang Som Rum (shot 30 ml)', weight: '30 мл', image: null }),
-  m('Sang Som Rum (бутылка 0.3 л)', 'Крепкий алкоголь', 350, 'Тайский ром.', { group: 'drinks', nameEn: 'Sang Som Rum (bottle 0.3 L)', weight: '0.3 л', image: null }),
+  m('Sang Som Rum (бутылка 0.3 л)', 'Крепкий алкоголь', 350, 'Тайский ром.', { group: 'drinks', nameEn: 'Sang Som Rum (bottle 0.3 L)', weight: '0,3 л', image: null }),
   m('Vodka ABSOLUT (шот 30 мл)', 'Крепкий алкоголь', 120, 'Шведская водка.', { group: 'drinks', nameEn: 'Vodka ABSOLUT (shot 30 ml)', weight: '30 мл', image: null }),
-  m('Vodka ABSOLUT (бутылка 0.7 л)', 'Крепкий алкоголь', 1900, 'Шведская водка.', { group: 'drinks', nameEn: 'Vodka ABSOLUT (bottle 0.7 L)', weight: '0.7 л', image: null }),
+  m('Vodka ABSOLUT (бутылка 0.7 л)', 'Крепкий алкоголь', 1900, 'Шведская водка.', { group: 'drinks', nameEn: 'Vodka ABSOLUT (bottle 0.7 L)', weight: '0,7 л', image: null }),
   m('Vodka ABSOLUT (бутылка 1 л)', 'Крепкий алкоголь', 2500, 'Шведская водка.', { group: 'drinks', nameEn: 'Vodka ABSOLUT (bottle 1 L)', weight: '1 л', image: null }),
   m('Перша Гільдія (шот 30 мл)', 'Крепкий алкоголь', 160, 'Украинская водка.', { group: 'drinks', nameEn: 'Persha Hildiia (shot 30 ml)', weight: '30 мл', image: null }),
-  m('Перша Гільдія (бутылка 0.7 л)', 'Крепкий алкоголь', 2600, 'Украинская водка.', { group: 'drinks', nameEn: 'Persha Hildiia (bottle 0.7 L)', weight: '0.7 л', image: null }),
+  m('Перша Гільдія (бутылка 0.7 л)', 'Крепкий алкоголь', 2600, 'Украинская водка.', { group: 'drinks', nameEn: 'Persha Hildiia (bottle 0.7 L)', weight: '0,7 л', image: null }),
   m('Black Label (шот 30 мл)', 'Крепкий алкоголь', 200, 'Купажированный шотландский виски.', { group: 'drinks', nameEn: 'Black Label (shot 30 ml)', weight: '30 мл', image: null }),
   m('Black Label (бутылка 1 л)', 'Крепкий алкоголь', 4500, 'Купажированный шотландский виски.', { group: 'drinks', nameEn: 'Black Label (bottle 1 L)', weight: '1 л', image: null }),
   m('GILBEY’S Vodka (шот 30 мл)', 'Крепкий алкоголь', 80, 'Водка.', { group: 'drinks', nameEn: 'GILBEY’S Vodka (shot 30 ml)', weight: '30 мл', image: null }),
-  m('GILBEY’S Vodka (бутылка 0.7 л)', 'Крепкий алкоголь', 900, 'Водка.', { group: 'drinks', nameEn: 'GILBEY’S Vodka (bottle 0.7 L)', weight: '0.7 л', image: null }),
-  m('GILBEY’S Gin (шот 30 мл)', 'Крепкий алкоголь', 80, 'Джин в стиле London Dry.', { group: 'drinks', nameEn: 'GILBEY’S Gin (shot 30 ml)', weight: '30 мл', image: null }),
-  m('GILBEY’S Gin (бутылка 0.7 л)', 'Крепкий алкоголь', 900, 'Джин в стиле London Dry.', { group: 'drinks', nameEn: 'GILBEY’S Gin (bottle 0.7 L)', weight: '0.7 л', image: null }),
+  m('GILBEY’S Vodka (бутылка 0.7 л)', 'Крепкий алкоголь', 900, 'Водка.', { group: 'drinks', nameEn: 'GILBEY’S Vodka (bottle 0.7 L)', weight: '0,7 л', image: null }),
+  m('GILBEY’S Gin (шот 30 мл)', 'Крепкий алкоголь', 80, 'Сухой джин в лондонском стиле.', { group: 'drinks', nameEn: 'GILBEY’S Gin (shot 30 ml)', weight: '30 мл', image: null }),
+  m('GILBEY’S Gin (бутылка 0.7 л)', 'Крепкий алкоголь', 900, 'Сухой джин в лондонском стиле.', { group: 'drinks', nameEn: 'GILBEY’S Gin (bottle 0.7 L)', weight: '0,7 л', image: null }),
 
   // ----- НАПИТКИ · Соки -----
   m('Orange Juice', 'Безалкогольные', 50, '', {
     group: 'drinks', nameEn: 'Orange Juice', weight: '0.25 л', image: null }),
 
   // ----- НАПИТКИ · Морс -----
-  m('Домашний клюквенный морс 0.33 л', 'Безалкогольные', 60, 'Натуральный, освежающий и полезный напиток.', { group: 'drinks', nameEn: 'Homemade Cranberry Juice 0.33 L', style: 'Клюквенный морс', weight: '0.33 л', composition: 'клюква, вода, сахар', image: '/menu/mors-033.jpg' }),
+  m('Домашний клюквенный морс', 'Безалкогольные', 80, 'Домашний напиток из клюквы.', { group: 'drinks', nameEn: 'Homemade Cranberry Mors', style: 'Клюквенный морс', weight: '0,325 л', composition: 'клюква, вода, сахар', image: '/menu/mors-033.jpg' }),
   m('Домашний клюквенный морс 0.2 л', 'Безалкогольные', 40, 'Натуральный, освежающий и полезный напиток.', { group: 'drinks', nameEn: 'Homemade Cranberry Juice 0.2 L', style: 'Клюквенный морс', weight: '0.2 л', composition: 'клюква, вода, сахар', image: '/menu/mors-022.jpg' }),
 
   // ----- ЕДА · Горячие, рыбные и мясные закуски -----
-  m('Самса с говядиной', 'Горячие закуски', 240, 'Печёная самса с говяжьей начинкой.', { nameEn: 'Beef Samsa', image: '' }),
-  m('Самса с курицей', 'Горячие закуски', 190, 'Печёная самса с куриной начинкой.', { nameEn: 'Chicken Samsa', image: '' }),
-  m('Самса с сыром', 'Горячие закуски', 240, 'Печёная самса с сырной начинкой.', { nameEn: 'Cheese Samsa', image: '' }),
-  m('Брускетта с копчёным лососем', 'Рыбные и мясные закуски', 190, 'Поджаренный хлеб с копчёным лососем.', { nameEn: 'Smoked Salmon Bruschetta', image: '' }),
+  m('Самса с говядиной', 'Горячие закуски', 240, 'Печёная самса с говяжьей начинкой.', { composition: 'Печёная самса с говяжьей начинкой.', nameEn: 'Beef Samsa', image: '' }),
+  m('Самса с курицей', 'Горячие закуски', 190, 'Печёная самса с куриной начинкой.', { composition: 'Печёная самса с куриной начинкой.', nameEn: 'Chicken Samsa', image: '' }),
+  m('Самса с сыром', 'Горячие закуски', 240, 'Печёная самса с сырной начинкой.', { composition: 'Печёная самса с сырной начинкой.', nameEn: 'Cheese Samsa', image: '' }),
+  m('Брускетта с копчёным лососем', 'Рыбные и мясные закуски', 190, 'Поджаренный хлеб с копчёным лососем.', { composition: 'Поджаренный хлеб с копчёным лососем.', nameEn: 'Smoked Salmon Bruschetta', image: '' }),
 ];
 
 // Каждый напиток — складская позиция; 1 заказанная единица = -1 бутылка или шот.
@@ -488,45 +488,51 @@ menu.push(
     nameEn: "Lavash", composition: "Тонкий пшеничный лаваш.", image: '' }),
   // Напитки из печатной карты добавляются без техкарт и без начальных остатков.
   // На действующем сервере складские позиции привязываются по фактическим ID.
-  m("Sprite", "Безалкогольные", 50, '', {
+  m('Coca-Cola', 'Безалкогольные', 50, 'Газированный напиток Coca-Cola.', {
+    group: 'drinks', nameEn: 'Coca-Cola', weight: '0,25 л', image: '' }),
+  m('Содовая', 'Безалкогольные', 20, 'Газированная вода.', {
+    group: 'drinks', nameEn: 'Soda Water', weight: '0,33 л', image: '' }),
+  m('Вода', 'Безалкогольные', 15, 'Питьевая вода.', {
+    group: 'drinks', nameEn: 'Drinking Water', weight: '0,33 л', image: '' }),
+  m("Sprite", "Безалкогольные", 50, 'Лимонно-лаймовый газированный напиток.', {
     group: 'drinks', nameEn: "Sprite", weight: "0,33 л", composition: "Лимонно-лаймовый газированный напиток.", image: '' }),
-  m("Schweppes Lemon Soda", "Безалкогольные", 50, '', {
+  m("Schweppes Lemon Soda", "Безалкогольные", 50, 'Лимонная газированная вода.', {
     group: 'drinks', nameEn: "Schweppes Lemon Soda", weight: "0,33 л", composition: "Лимонная газированная вода.", image: '' }),
-  m("Red Bull (Thai)", "Безалкогольные", 50, '', {
+  m("Red Bull (Thai)", "Безалкогольные", 50, 'Тайский энергетический напиток.', {
     group: 'drinks', nameEn: "Red Bull (Thai)", weight: "0,15 л", composition: "Тайский энергетический напиток.", image: '' }),
-  m("Red Bull (Original)", "Безалкогольные", 120, '', {
+  m("Red Bull (Original)", "Безалкогольные", 120, 'Оригинальный энергетический напиток.', {
     group: 'drinks', nameEn: "Red Bull (Original)", weight: "0,25 л", composition: "Оригинальный энергетический напиток.", image: '' }),
-  m("Томатный сок", "Безалкогольные", 50, '', {
+  m("Томатный сок", "Безалкогольные", 50, 'Томатный сок.', {
     group: 'drinks', nameEn: "Tomato Juice", weight: "0,20 л", composition: "Томатный сок.", image: '' }),
-  m("Schweppes Tonic Water", "Безалкогольные", 50, '', {
+  m("Schweppes Tonic Water", "Безалкогольные", 50, 'Газированный тоник.', {
     group: 'drinks', nameEn: "Schweppes Tonic Water", weight: "0,33 л", composition: "Газированный тоник.", image: '' }),
-  m("Квас", "Безалкогольные", 150, '', {
+  m("Квас", "Безалкогольные", 150, 'Холодный квас.', {
     group: 'drinks', nameEn: "Kvass", weight: "0,4 л", composition: "Холодный квас.", image: '' }),
-  m("Sanpellegrino", "Безалкогольные", 100, '', {
+  m("Sanpellegrino", "Безалкогольные", 100, 'Газированная минеральная вода.', {
     group: 'drinks', nameEn: "Sanpellegrino", weight: "0,5 л", composition: "Газированная минеральная вода.", image: '' }),
-  m("Sanpellegrino — гранат и апельсин", "Безалкогольные", 90, '', {
+  m("Sanpellegrino — гранат и апельсин", "Безалкогольные", 90, 'Газированный напиток со вкусом граната и апельсина.', {
     group: 'drinks', nameEn: "Sanpellegrino - Pomegranate & Orange", weight: "0,33 л", composition: "Газированный напиток со вкусом граната и апельсина.", image: '' }),
-  m("Sanpellegrino — лимон", "Безалкогольные", 90, '', {
+  m("Sanpellegrino — лимон", "Безалкогольные", 90, 'Газированный лимонный напиток.', {
     group: 'drinks', nameEn: "Sanpellegrino - Lemon", weight: "0,33 л", composition: "Газированный лимонный напиток.", image: '' }),
-  m("Sanpellegrino — красный апельсин", "Безалкогольные", 90, '', {
+  m("Sanpellegrino — красный апельсин", "Безалкогольные", 90, 'Газированный напиток со вкусом красного апельсина.', {
     group: 'drinks', nameEn: "Sanpellegrino - Blood Orange", weight: "0,33 л", composition: "Газированный напиток со вкусом красного апельсина.", image: '' }),
-  m("Sanpellegrino — апельсин", "Безалкогольные", 90, '', {
+  m("Sanpellegrino — апельсин", "Безалкогольные", 90, 'Газированный апельсиновый напиток.', {
     group: 'drinks', nameEn: "Sanpellegrino - Orange", weight: "0,33 л", composition: "Газированный апельсиновый напиток.", image: '' }),
-  m("Sanpellegrino — грейпфрут", "Безалкогольные", 90, '', {
+  m("Sanpellegrino — грейпфрут", "Безалкогольные", 90, 'Газированный напиток со вкусом грейпфрута.', {
     group: 'drinks', nameEn: "Sanpellegrino - Grapefruit", weight: "0,33 л", composition: "Газированный напиток со вкусом грейпфрута.", image: '' }),
-  m("Sunraysia — яблоко", "Безалкогольные", 120, '', {
+  m("Sunraysia — яблоко", "Безалкогольные", 120, 'Натуральный яблочный сок.', {
     group: 'drinks', nameEn: "Sunraysia - Apple", weight: "0,25 л", composition: "Натуральный яблочный сок.", image: '' }),
-  m("Sunraysia — апельсин", "Безалкогольные", 120, '', {
+  m("Sunraysia — апельсин", "Безалкогольные", 120, 'Натуральный апельсиновый сок.', {
     group: 'drinks', nameEn: "Sunraysia - Orange", weight: "0,25 л", composition: "Натуральный апельсиновый сок.", image: '' }),
-  m("Sunraysia — виноград", "Безалкогольные", 120, '', {
+  m("Sunraysia — виноград", "Безалкогольные", 120, 'Натуральный виноградный сок.', {
     group: 'drinks', nameEn: "Sunraysia - Grape", weight: "0,25 л", composition: "Натуральный виноградный сок.", image: '' }),
-  m("Sunraysia — груша", "Безалкогольные", 120, '', {
+  m("Sunraysia — груша", "Безалкогольные", 120, 'Натуральный грушевый сок.', {
     group: 'drinks', nameEn: "Sunraysia - Pear", weight: "0,25 л", composition: "Натуральный грушевый сок.", image: '' }),
-  m("Sunraysia — манго", "Безалкогольные", 120, '', {
+  m("Sunraysia — манго", "Безалкогольные", 120, 'Натуральный сок манго.', {
     group: 'drinks', nameEn: "Sunraysia - Mango", weight: "0,25 л", composition: "Натуральный сок манго.", image: '' }),
-  m("Bundaberg Ginger Beer 0%", "Безалкогольные", 120, '', {
+  m("Bundaberg Ginger Beer 0%", "Безалкогольные", 120, 'Безалкогольный имбирный напиток.', {
     group: 'drinks', nameEn: "Bundaberg Ginger Beer 0%", weight: "0,375 л", composition: "Безалкогольный имбирный напиток.", image: '' }),
-  m("Bundaberg Root Beer 0%", "Безалкогольные", 120, '', {
+  m("Bundaberg Root Beer 0%", "Безалкогольные", 120, 'Безалкогольный газированный напиток Root Beer.', {
     group: 'drinks', nameEn: "Bundaberg Root Beer 0%", weight: "0,375 л", composition: "Безалкогольный газированный напиток Root Beer.", image: '' }),
   m("Куриные стрипсы", "Горячие закуски", 140, '', {
     nameEn: "Chicken Strips", weight: "100 г", composition: "Куриное филе, панировка, специи.", image: '' }),
@@ -575,7 +581,6 @@ const MENU_SEED = menu.slice();
 // Позиции, переименованные на боевом сервере скриптом синхронизации:
 // «имя в сиде» → «имя в базе». Без этой карты досев создал бы дубли.
 const MENU_RENAMES = {
-  'Домашний клюквенный морс 0.33 л': 'Домашний клюквенный морс 0.33 L',
   'Домашний клюквенный морс 0.2 л': 'Домашний клюквенный морс 0.22 L',
 };
 
@@ -590,8 +595,8 @@ const MENU_RENAMES = {
  * Применяется один раз по факту: если позиции с таким именем уже нет
  * (или имя занято), шаг просто пропускается — повторный старт безопасен.
  *
- * Повод: сверка с печатной картой бара (EN, версия 2026-08). Вес и объём
- * там отдельной колонкой, поэтому из названий они убраны в поле weight.
+ * Вес и объём из печатной карты хранятся в поле weight. Разливное пиво,
+ * порции крепкого алкоголя и варианты плова сохраняют отдельные названия.
  */
 const MENU_RENAME_TO = {
   "Шашлык из свинины на кости": "Антрекот",
@@ -654,6 +659,23 @@ const MENU_RENAME_TO = {
   'Бельгийское нефильтрованное (0.4 L)': 'Бельгийское нефильтрованное (разливное)',
   'Ирландский эль (0.4 L)': 'Ирландский эль (разливное)',
   'Жигулёвское (0.4 L)': 'Жигулёвское (разливное)',
+  'Салат огурец, помидор, болгарский перец': 'Овощной салат с болгарским перцем',
+  'Beef Smash Burger': 'Beef smash burger',
+  'Chicken Mushroom Burger': 'Chicken mushroom burger',
+  'Beef Mushroom Burger': 'Beef mushroom burger',
+  'Beef Smash Burger with Bacon': 'Beef smash burger bacon',
+  'Pulled Pork Burger': 'Pulled pork burger',
+  'Beef Smash Burger with Jalapeño': 'Beef smash burger с халапеньо',
+  'Chicken Burger with Jalapeño': 'Chicken burger с халапеньо',
+  'Chicken Cheese Burger': 'Chicken cheese burger',
+  'Хор Мок Талай — карри с морепродуктами в кокосе': 'Хор Мок Талай - морепродукты с карри в кокосе',
+  'Кау Пад Тай — жареный рис с курицей': 'Кау Пад Тай',
+  'Bitburger Beer 0.0%': 'Bitburger Beer 0.0% (безалкогольное)',
+  'Домашний клюквенный морс 0.33 L': 'Домашний клюквенный морс',
+  'Домашний клюквенный морс 0.33 л': 'Домашний клюквенный морс',
+  'Сода': 'Содовая',
+  'Соломка копчёная чечил «паутинка»': 'Соломка копчёная — чечил «Паутинка»',
+  'Соломка белая чечил «паутинка»': 'Соломка белая — чечил «Паутинка»',
 };
 
 /** Переименовывает позиции по MENU_RENAME_TO. Возвращает список изменений. */
@@ -707,17 +729,20 @@ const MENU_RETIRED = [
  * позиции, меняйте её ЗДЕСЬ. Держите список коротким по этой же причине.
  */
 const MENU_PRICES = {
+  // Цены из действующего бумажного меню.
+  'Аджапсандал': 250,
+  'Цезарь': 300,
+  'Стейк из сёмги на углях': 450,
+  'Утка конфи': 350,
   // Цена утверждена владельцем 2026-10-20.
   'Ирландский эль (разливное)': 120,
   // Салаты — прайс утверждён владельцем 2026-08-27
   'Салат из свежей тыквы': 140,
   'Битые огурцы': 100,
-  'Салат огурец, помидор, болгарский перец': 120,
+  'Овощной салат с болгарским перцем': 120,
   'Витаминный': 100,
-  'Цезарь': 180,
   'Нисуаз с тунцом и анчоусами': 220,
   'Вальдорф': 190,
-  'Аджапсандал': 220,
   // Расхождения с печатной картой бара (EN, версия 2026-08) — карта старше базы.
   'Плейбой': 240,                                          // было 140
   'Салат Луи с креветками': 260,
