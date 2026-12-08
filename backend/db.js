@@ -131,7 +131,7 @@ export function lockDownPublicDemoAccounts(verify, randomSecret) {
 // Категории по группам: еда / напитки
 export const categoryGroups = {
   food: [
-    'Горячие блюда', 'Плов', 'Бургеры', 'Тайская кухня', 'Салаты',
+    'Горячие блюда', 'Плов', 'Бургеры', 'Пицца', 'Тайская кухня', 'Салаты',
     'Фирменные маринады и соленья «Грот»', 'Супы', 'Гарниры',
     'Горячие закуски', 'Сырные закуски', 'Орехи и снеки', 'Рыбные и мясные закуски', 'Закуски к пиву',
   ],
@@ -568,6 +568,16 @@ menu.push(
     nameEn: "Dried Zander Strips", weight: "50 г", composition: "Вяленый судак.", image: '' }),
   m("Соломка из вяленой щуки", "Рыбные и мясные закуски", 130, '', {
     nameEn: "Dried Pike Strips", weight: "50 г", composition: "Вяленая щука.", image: '' }),
+  m('Бородинские гренки с чесноком', 'Горячие закуски', 120, '', {
+    nameEn: 'Borodinsky Croutons with Garlic', composition: 'Бородинский хлеб, чеснок.', image: '' }),
+  m('Chicken Bosco', 'Пицца', 300, '', {
+    nameEn: 'Chicken Bosco', composition: 'Курица, грибы, сливочный соус.', image: '' }),
+  m('Salmon Rosso', 'Пицца', 300, '', {
+    nameEn: 'Salmon Rosso', composition: 'Лосось, сливочный сыр, руккола.', image: '' }),
+  m('Beef Fire', 'Пицца', 300, '', {
+    nameEn: 'Beef Fire', composition: 'Говядина, помидоры черри, пармезан.', image: '' }),
+  m('Four Cheeses', 'Пицца', 300, '', {
+    nameEn: 'Four Cheeses', composition: 'Моцарелла, горгонзола, пармезан, чеддер.', image: '' }),
 );
 
 // Снимок сида меню — делается ДО того, как persistence заменит массив данными
